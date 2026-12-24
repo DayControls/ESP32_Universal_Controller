@@ -1,0 +1,6 @@
+To access the Graphic and Logic Builder: 
+Download the .ZIP file
+Go to: HVAC GRAPHIC AND LOGIC BUILDER > hvac-controller > builder > graphic_builder.html
+
+Once a graphics and logic program has been built, Click "Save/Load" and Copy the code. 
+If the supplied firmware has been loaded to the ESP32, you can paste this updated code in the Save/Load window of the ESP32 and load it directly to the board over WiFi.
